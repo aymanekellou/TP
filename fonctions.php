@@ -23,6 +23,17 @@ function Multiplication(float $z , float $p):float{
     return $z * $p ;
 }
 
+function Maximan(float $a , float $b , float $c):float {
+
+    $max = $a ;
+    if($b >$a){
+        $max=$b;
+        }elseif($c>$b){
+            $max=$c;
+        }
+        return $max ;
+}
+
 
 
 
@@ -35,3 +46,5 @@ echo"<br/>";
 echo estPair(6);
 echo"<br/>";
 echo Multiplication(6, 5);
+echo"<br/>";
+echo "le maximan est :".Maximan(6, 5 , 10);
