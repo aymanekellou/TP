@@ -34,6 +34,10 @@ function Maximan(float $a , float $b , float $c):float {
         return $max ;
 }
 
+function maximumAvecMax(float $a, float $b, float $c): float
+{
+    return max($a, $b, $c);
+}
 
 
 
@@ -48,3 +52,5 @@ echo"<br/>";
 echo Multiplication(6, 5);
 echo"<br/>";
 echo "le maximan est :".Maximan(6, 5 , 10);
+echo"<br/>";
+echo maximumAvecMax( 12 , 58 , 66);
